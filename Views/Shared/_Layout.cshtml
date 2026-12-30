@@ -1,0 +1,36 @@
+@{
+    bool history = ViewContext.RouteData.Values["action"]?.ToString() is "History" or "Logs" or "Log";
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] · AP Invoices</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+<header>
+    <div class="container-xl">
+        <a href="/" class="brand"><span>AP</span> Invoices</a>
+        <nav aria-label="Main">
+            <a asp-controller="Invoice" asp-action="Index" aria-current="@(!history ? "page" : null)">Dashboard</a>
+            <a asp-controller="Invoice" asp-action="History" aria-current="@(history ? "page" : null)">Integration History</a>
+        </nav>
+        <span class="test-mode">Mock only</span>
+    </div>
+</header>
+<main class="container-xl py-4">
+    @foreach (var kind in new[] { "Success", "Warning" })
+    {
+        if (TempData[kind] is string message)
+        {
+            <div role="alert" class="alert alert-@kind.ToLowerInvariant()">@message</div>
+        }
+    }
+    @RenderBody()
+</main>
+<script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

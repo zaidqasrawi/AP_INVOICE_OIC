@@ -1,0 +1,11 @@
+@model ReportPage
+@{
+    var export = Url.Action(Model.History ? "ExportHistory" : "Export", new { id = Model.InvoiceId });
+}
+<div class="heading">
+    <div>
+        <h1>@ViewData["Title"]</h1>
+        <span class="muted">@Model.Count.ToString("N0") matching @(Model.History ? "attempts" : "invoices") across all pages</span>
+    </div>
+    <a class="btn btn-outline-primary btn-sm" href="@Html.ReportLink(export)">Export Excel</a>
+</div>

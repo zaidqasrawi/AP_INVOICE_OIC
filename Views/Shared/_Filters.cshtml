@@ -1,0 +1,60 @@
+@model ReportPage
+@{
+    var f = Model.Filter;
+    IEnumerable<string> statuses = Model.History ? Model.Options : Posting.States;
+}
+<form class="filters" method="get" action="@Context.Request.Path">
+    <input type="hidden" name="sort" value="@f.Sort" />
+    <input type="hidden" name="asc" value="@f.Asc.ToString()" />
+    <label class="search">Search
+        <input class="form-control form-control-sm" type="search" name="search" maxlength="100" value="@f.Search"
+               placeholder="@(Model.History ? "Invoice or log ID" : "Invoice number or ID")" />
+    </label>
+    <label>Status
+        <select class="form-select form-select-sm" name="status">
+            <option value="">All statuses</option>
+            @foreach (var status in statuses)
+            {
+                <option value="@status" selected="@(status == f.Status)">@Posting.Label(status)</option>
+            }
+        </select>
+    </label>
+    @if (Model.History)
+    {
+        <label>Mode
+            <select class="form-select form-select-sm" name="mock">
+                <option value="">All modes</option>
+                <option value="true" selected="@(f.Mock == true)">Mock</option>
+                <option value="false" selected="@(f.Mock == false)">Live</option>
+            </select>
+        </label>
+    }
+    else
+    {
+        <label>Currency
+            <select class="form-select form-select-sm" name="currency" asp-items="@(new SelectList(Model.Options, f.Currency))">
+                <option value="">All</option>
+            </select>
+        </label>
+        <label>Attachments
+            <select class="form-select form-select-sm" name="attached">
+                <option value="">Any</option>
+                <option value="true" selected="@(f.Attached == true)">With files</option>
+                <option value="false" selected="@(f.Attached == false)">Without files</option>
+            </select>
+        </label>
+    }
+    <label>@(Model.History ? "Created" : "Invoice date") from
+        <input class="form-control form-control-sm" type="date" name="from" value="@f.From?.ToString("yyyy-MM-dd")" />
+    </label>
+    <label>To
+        <input class="form-control form-control-sm" type="date" name="to" value="@f.To?.ToString("yyyy-MM-dd")" />
+    </label>
+    <label>Rows
+        <select class="form-select form-select-sm" name="size" asp-items="@(new SelectList(new[] {10,25,50,100},f.Size))"></select>
+    </label>
+    <div class="tools">
+        <button class="btn btn-primary btn-sm">Apply</button>
+        <a class="btn btn-light btn-sm" href="@Context.Request.Path">Clear</a>
+    </div>
+</form>

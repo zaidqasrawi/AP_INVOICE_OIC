@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APInvoice.Dashboard.csproj" />
+  <Project Path="Tests/Dashboard.Tests.csproj" />
+</Solution>

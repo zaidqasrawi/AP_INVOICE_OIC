@@ -1,0 +1,3 @@
+@model ErrorViewModel
+@{ ViewData["Title"] = "Request failed"; }
+<section class="panel"><h1>Request failed</h1><p>Please check the latest status before retrying. If this continues, check the SQL Server connection and invoice tables.</p><p>Reference @Model.RequestId</p><a href="/">Return to dashboard</a></section>

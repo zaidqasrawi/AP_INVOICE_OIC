@@ -1,0 +1,22 @@
+@model Metrics
+<section class="panel" aria-label="Filtered invoice statistics">
+    <dl class="metrics">
+        <div><dt>Total invoices</dt><dd>@Model.Total.ToString("N0")</dd></div>
+        @foreach (var status in Posting.States)
+        {
+            <div>
+                <dt>@Posting.Label(status)</dt>
+                <dd class="@status">@Model.Counts.GetValueOrDefault(status).ToString("N0")</dd>
+            </div>
+        }
+    </dl>
+    <div class="totals">
+        <span class="muted">Currency totals</span>
+        @foreach (var item in Model.Totals)
+        {
+            <span>@item.Currency <strong>@item.Amount.ToString("N4")</strong></span>
+        }
+        @if (Model.Totals.Count == 0) { <span>—</span> }
+        <span class="muted ms-md-auto">@Model.Files attachments · @Model.WithFiles invoices with attachments · @(Model.Total - Model.WithFiles) without</span>
+    </div>
+</section>

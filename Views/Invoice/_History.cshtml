@@ -1,0 +1,38 @@
+@model HistoryPage
+@{
+    var f = Model.Page.Filter;
+    string Arrow(string sort) => f.Sort != sort ? " ↕" : f.Asc ? " ↑" : " ↓";
+}
+<partial name="_ReportHeader" model="Model.Page"/>
+<section class="panel listing">
+<partial name="_Filters" model="Model.Page" />
+<div class="table-responsive" tabindex="0" aria-label="Integration history">
+<table>
+    <thead><tr>
+        <th><a href="@Html.ReportLink(sort:"log")">Log ID @Arrow("log")</a></th>
+        <th><a href="@Html.ReportLink(sort:"number")">Invoice @Arrow("number")</a></th>
+        <th><a href="@Html.ReportLink(sort:"status")">Status @Arrow("status")</a></th>
+        <th>Mode</th>
+        <th><a href="@Html.ReportLink(sort:"date")">Created @Arrow("date")</a></th>
+        <th><a href="@Html.ReportLink(sort:"completed")">Completed @Arrow("completed")</a></th>
+        <th>Duration</th><th>Error</th>
+    </tr></thead>
+    <tbody>
+    @foreach(var l in Model.Rows)
+    {
+        <tr>
+            <td><a asp-action="Log" asp-route-id="@l.Id">#@l.Id</a></td>
+            <td><a asp-action="Details" asp-route-id="@l.InvoiceId">@l.Number</a><small>@l.InvoiceId</small></td>
+            <td><partial name="_Status" model="l.Status"/></td>
+            <td>@(l.Mock?"Mock":"Live")</td>
+            <td>@l.Created.ToString("yyyy-MM-dd")<small>@l.Created.ToString("HH:mm:ss.fff zzz")</small></td>
+            <td>@l.Completed?.ToString("yyyy-MM-dd")<small>@l.Completed?.ToString("HH:mm:ss.fff zzz")</small></td>
+            <td>@l.Duration</td><td>@l.Error</td>
+        </tr>
+    }
+    </tbody>
+</table>
+</div>
+@if(Model.Rows.Count==0){<p class="empty">No matching integration attempts.</p>}
+<partial name="_Pager" model="Model.Page"/>
+</section>

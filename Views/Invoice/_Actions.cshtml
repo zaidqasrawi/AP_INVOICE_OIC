@@ -1,0 +1,15 @@
+@model InvoiceRow
+<div class="tools">
+    @if (ViewContext.RouteData.Values["action"]?.ToString() != "Details")
+    {
+        <a asp-action="Details" asp-route-id="@Model.Id">Details</a>
+    }
+    <a asp-action="Logs" asp-route-id="@Model.Id">Logs</a>
+    @if (Model.Eligible)
+    {
+        <form class="mock" asp-action="PostInvoice" asp-route-id="@Model.Id" method="post" data-invoice="@Model.Number">
+            <input type="hidden" name="returnUrl" value="@(Context.Request.Path + Context.Request.QueryString)" />
+            <button class="btn btn-sm btn-outline-primary">@(Model.Status == Posting.Failed ? "Retry" : "Mock POST")</button>
+        </form>
+    }
+</div>

@@ -1,0 +1,14 @@
+@model LogDetail
+@{var l = Model.Row; ViewData["Title"] = $"Log #{l.Id}";}
+<a asp-action="Logs" asp-route-id="@l.InvoiceId">← Invoice logs</a>
+<h1>@ViewData["Title"]</h1>
+<section class="panel summary">
+    <a asp-action="Details" asp-route-id="@l.InvoiceId">@l.Number · @l.InvoiceId</a>
+    <partial name="_Status" model="l.Status"/>
+    <span>@(l.Mock?"Mock":"Live") · @l.Duration</span>
+    <span>@l.Created.ToString("O")</span><span>@l.Error</span>
+</section>
+<section class="panel">
+    <h2>Request · redacted</h2><pre>@Model.Request</pre>
+    <h2>Response · redacted</h2><pre>@Model.Response</pre>
+</section>

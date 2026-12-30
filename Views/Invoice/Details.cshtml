@@ -1,0 +1,25 @@
+@model InvoiceDetail
+@{ var i = Model.Row; ViewData["Title"]="Invoice details"; }
+<a asp-action="Index">← Dashboard</a>
+<div class="heading"><h1>@i.Number</h1><partial name="_Actions" model="i" /></div>
+<section class="panel summary">
+    <div>Invoice ID<strong>@i.Id</strong></div>
+    <div>Invoice date<strong>@i.Date.ToString("MMM d, yyyy")</strong></div>
+    <div>Amount<strong>@i.Amount.ToString("N4") @i.Currency</strong></div>
+    <partial name="_Status" model="i.Status"/>
+</section>
+<section class="panel listing">
+    <h2 class="table-head">Attachment metadata (@Model.Attachments.Count)</h2>
+    @if (Model.Attachments.Count==0){<p class="empty">No attachments recorded.</p>}
+    else
+    {
+        <div class="table-responsive"><table>
+        <thead><tr><th>Attached document ID</th><th>Document ID</th><th>Entity</th><th>Attachment date</th><th>Created by</th></tr></thead>
+        <tbody>
+        @foreach(var a in Model.Attachments)
+        {
+            <tr><td>@a.AttachedDocumentId</td><td>@a.DocumentId</td><td>@a.EntityName</td><td>@a.AttachmentDate?.ToString("yyyy-MM-dd HH:mm zzz")</td><td>@a.AttachmentCreatedBy</td></tr>
+        }
+        </tbody></table></div>
+    }
+</section>

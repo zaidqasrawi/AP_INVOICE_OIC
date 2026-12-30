@@ -1,0 +1,4 @@
+@model HistoryPage
+@{ ViewData["Title"] = $"Logs for invoice {Model.Page.InvoiceId}"; }
+<a asp-action="Details" asp-route-id="@Model.Page.InvoiceId">← Invoice details</a>
+<partial name="_History" model="Model"/>

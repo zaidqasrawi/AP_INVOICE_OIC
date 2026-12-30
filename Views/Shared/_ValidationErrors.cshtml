@@ -1,0 +1,9 @@
+@if (!ViewData.ModelState.IsValid)
+{
+    <ul class="validation-summary-errors" role="alert">
+        @foreach (var error in ViewData.ModelState.Values.SelectMany(item => item.Errors))
+        {
+            <li>@(string.IsNullOrEmpty(error.ErrorMessage) ? "Check your input." : error.ErrorMessage)</li>
+        }
+    </ul>
+}

@@ -1,0 +1,100 @@
+is_global = true
+build_property.TargetFramework = net11.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v11.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = APInvoice.Dashboard
+build_property.RootNamespace = APInvoice.Dashboard
+build_property.ProjectDir = /Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 11.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 11.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9IaXN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/Log.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9Mb2cuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/Logs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9Mb2dzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/_Actions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9fQWN0aW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/_History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9fSGlzdG9yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Invoice/_Metrics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW52b2ljZS9fTWV0cmljcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/InvalidFilters.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0ludmFsaWRGaWx0ZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_Filters.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19GaWx0ZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_Pager.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19QYWdlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_ReportHeader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19SZXBvcnRIZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_Status.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19TdGF0dXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_ValidationErrors.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uRXJyb3JzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

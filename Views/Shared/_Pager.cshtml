@@ -1,0 +1,15 @@
+@model ReportPage
+@{var current = Model.Filter.Page;}
+<div class="pager">
+    <span>Page @current of @Model.Pages</span>
+    <div class="tools">
+        @if (current > 1)
+        {
+            <a class="btn btn-light" href="@Html.ReportLink(page:current-1)">Previous</a>
+        }
+        @if (current < Model.Pages)
+        {
+            <a class="btn btn-light" href="@Html.ReportLink(page:current+1)">Next</a>
+        }
+    </div>
+</div>

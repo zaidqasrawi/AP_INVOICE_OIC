@@ -1,0 +1,53 @@
+@model InvoicePage
+@{
+    ViewData["Title"] = "Invoice dashboard";
+    var f = Model.Page.Filter;
+    string Arrow(string sort) => f.Sort != sort ? " ↕" : f.Asc ? " ↑" : " ↓";
+}
+<partial name="_ReportHeader" model="Model.Page" />
+<partial name="_Metrics" model="Model.Stats" />
+<section class="panel listing">
+    <partial name="_Filters" model="Model.Page" />
+    <div class="table-head">
+        <h2>Invoices</h2>
+        <form id="bulk" asp-action="Bulk" class="mock tools" method="post" data-limit="@Model.Limit">
+            <input type="hidden" name="returnUrl" value="@(Context.Request.Path + Context.Request.QueryString)" />
+            <span id="count" aria-live="polite">0 selected</span>
+            <button class="btn btn-primary btn-sm" disabled>Mock POST selected</button>
+        </form>
+    </div>
+    <div class="table-responsive" tabindex="0" aria-label="Invoices">
+        <table class="invoice-table">
+            <thead>
+                <tr>
+                    <th><input id="all" type="checkbox" aria-label="Select eligible invoices on this page" disabled="@(!Model.Rows.Any(i => i.Eligible))" /></th>
+                    <th><a href="@Html.ReportLink(sort:"number")">Invoice @Arrow("number")</a></th>
+                    <th><a href="@Html.ReportLink(sort:"date")">Date @Arrow("date")</a></th>
+                    <th class="num"><a href="@Html.ReportLink(sort:"amount")">Amount @Arrow("amount")</a></th>
+                    <th>Attachments</th>
+                    <th><a href="@Html.ReportLink(sort:"status")">Status @Arrow("status")</a></th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var row in Model.Rows)
+            {
+                <tr>
+                    <td><input type="checkbox" name="ids" value="@row.Id" form="bulk" aria-label="Select @row.Number" disabled="@(!row.Eligible)" /></td>
+                    <td><a asp-action="Details" asp-route-id="@row.Id">@row.Number</a><small>@row.Id</small></td>
+                    <td>@row.Date.ToString("MMM d, yyyy")</td>
+                    <td class="num"><strong>@row.Amount.ToString("N4")</strong> @row.Currency</td>
+                    <td>@row.Attachments</td>
+                    <td><partial name="_Status" model="row.Status" /></td>
+                    <td><partial name="_Actions" model="row" /></td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+    @if (Model.Rows.Count == 0)
+    {
+        <p class="empty">No matching invoices. Try clearing the filters.</p>
+    }
+    <partial name="_Pager" model="Model.Page" />
+</section>
