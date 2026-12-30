@@ -9,7 +9,8 @@ using System.Globalization;
 CultureInfo.DefaultThreadCurrentCulture = CultureInfo.GetCultureInfo("en-US");
 var builder = WebApplication.CreateBuilder(args);
 // This demo exposes invoice data without a sign-in. Listen on loopback only.
-builder.WebHost.ConfigureKestrel(server => server.ListenLocalhost(5080));
+var port = builder.Configuration.GetValue("PORT", 5080);
+builder.WebHost.ConfigureKestrel(server => server.ListenLocalhost(port));
 var services = builder.Services;
 
 services.AddControllersWithViews(o => o.Filters.Add(new AutoValidateAntiforgeryTokenAttribute()));
