@@ -994,11 +994,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj",
+      "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj",
       "projectName": "APInvoice.Dashboard",
-      "projectPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj",
+      "projectPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj",
       "packagesPath": "/Users/zaidqasrawi/.nuget/packages/",
-      "outputPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/obj/",
+      "outputPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/zaidqasrawi/.nuget/NuGet/NuGet.Config"

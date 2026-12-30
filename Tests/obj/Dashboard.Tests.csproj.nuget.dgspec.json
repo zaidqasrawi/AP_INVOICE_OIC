@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Tests/Dashboard.Tests.csproj": {}
+    "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/Tests/Dashboard.Tests.csproj": {}
   },
   "projects": {
-    "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj": {
+    "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj",
+        "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj",
         "projectName": "APInvoice.Dashboard",
-        "projectPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj",
+        "projectPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj",
         "packagesPath": "/Users/zaidqasrawi/.nuget/packages/",
-        "outputPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/obj/",
+        "outputPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/zaidqasrawi/.nuget/NuGet/NuGet.Config"
@@ -520,14 +520,14 @@
         }
       }
     },
-    "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Tests/Dashboard.Tests.csproj": {
+    "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/Tests/Dashboard.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Tests/Dashboard.Tests.csproj",
+        "projectUniqueName": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/Tests/Dashboard.Tests.csproj",
         "projectName": "Dashboard.Tests",
-        "projectPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Tests/Dashboard.Tests.csproj",
+        "projectPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/Tests/Dashboard.Tests.csproj",
         "packagesPath": "/Users/zaidqasrawi/.nuget/packages/",
-        "outputPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/Tests/obj/",
+        "outputPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/Tests/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/zaidqasrawi/.nuget/NuGet/NuGet.Config"
@@ -543,8 +543,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj": {
-                "projectPath": "/Users/zaidqasrawi/asaas/AP_ASP_DASHBOARD/APInvoice.Dashboard/APInvoice.Dashboard.csproj"
+              "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj": {
+                "projectPath": "/Users/zaidqasrawi/asaas/AP_INVOICE_OIC/APInvoice.Dashboard.csproj"
               }
             }
           }
