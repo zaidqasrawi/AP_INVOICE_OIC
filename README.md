@@ -12,7 +12,7 @@
 
    ```sh
    dotnet restore
-   dotnet run --launch-profile http
-   ```
+   PORT=5081 dotnet run --launch-profile http  
+```
 
-4. Open [http://localhost:5080](http://localhost:5080). Press Ctrl+C in the server terminal to stop it.
+4. Open [http://localhost:5081](http://localhost:5081). Press Ctrl+C in the server terminal to stop it.
